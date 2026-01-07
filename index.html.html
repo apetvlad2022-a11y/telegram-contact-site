@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Связь с Владиславом Апет | Telegram</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="https://telegram.org/favicon.ico">
+    
+    <style>
+        /* СБРОС СТИЛЕЙ */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        /* ОСНОВНЫЕ ПЕРЕМЕННЫЕ */
+        :root {
+            --telegram-blue: #0088cc;
+            --telegram-blue-dark: #0077b5;
+            --telegram-light: #e3f2fd;
+            --gradient-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --gradient-telegram: linear-gradient(135deg, #0088cc 0%, #00b2ff 100%);
+            --white: #ffffff;
+            --black: #1a1a1a;
+            --gray-light: #f5f7fa;
+            --gray: #6c757d;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            --shadow-hover: 0 20px 50px rgba(0, 136, 204, 0.15);
+            --radius: 24px;
+            --radius-sm: 12px;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        /* ТЕЛО СТРАНИЦЫ */
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--gradient-primary);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            color: var(--black);
+            line-height: 1.6;
+        }
+        
+        /* АНИМАЦИИ */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        @keyframes shine {
+            0% { background-position: -200% center; }
+            100% { background-position: 200% center; }
+        }
+        
+        /* КОНТЕЙНЕР */
+        .container {
+            max-width: 500px;
+            width: 100%;
+            animation: fadeIn 0.8s ease-out;
+        }
+        
+        /* КАРТОЧКА */
+        .card {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 50px 40px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+        }
+        
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: var(--gradient-telegram);
+        }
+        
+        /* ЛОГОТИП TELEGRAM */
+        .telegram-logo {
+            width: 100px;
+            height: 100px;
+            background: var(--gradient-telegram);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 30px;
+            color: white;
+            font-size: 48px;
+            animation: float 3s ease-in-out infinite;
+            box-shadow: 0 10px 30px rgba(0, 136, 204, 0.3);
+        }
+        
+        /* ЗАГОЛОВКИ */
+        .title {
+            font-size: 2.8rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            background: var(--gradient-telegram);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1.2;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--gray);
+            margin-bottom: 40px;
+            font-weight: 400;
+        }
+        
+        /* ОСНОВНАЯ КНОПКА */
+        .main-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            background: var(--gradient-telegram);
+            background-size: 200% auto;
+            color: white;
+            text-decoration: none;
+            padding: 22px 45px;
+            border-radius: var(--radius-sm);
+            font-size: 1.3rem;
+            font-weight: 700;
+            transition: var(--transition);
+            margin: 25px auto;
+            border: none;
+            cursor: pointer;
+            width: 100%;
+            max-width: 400px;
+            position: relative;
+            overflow: hidden;
+            animation: pulse 2s infinite;
+        }
+        
+        .main-button:hover {
+            animation: shine 1.5s linear infinite;
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(0, 136, 204, 0.4);
+        }
+        
+        .main-button i {
+            font-size: 26px;
+        }
+        
+        /* USERNAME */
+        .username-box {
+            background: var(--telegram-light);
+            border-radius: var(--radius-sm);
+            padding: 25px;
+            margin: 30px 0;
+            border: 2px dashed rgba(0, 136, 204, 0.3);
+            transition: var(--transition);
+        }
+        
+        .username-box:hover {
+            border-color: var(--telegram-blue);
+            background: rgba(0, 136, 204, 0.05);
+            transform: scale(1.02);
+        }
+        
+        .username-label {
+            font-size: 1rem;
+            color: var(--gray);
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+        
+        .username {
+            font-family: 'Courier New', monospace;
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--telegram-blue);
+            letter-spacing: 1px;
+            background: white;
+            padding: 15px 30px;
+            border-radius: 10px;
+            display: inline-block;
+            border: 2px solid rgba(0, 136, 204, 0.2);
+            cursor: pointer;
+            transition: var(--transition);
+            user-select: all;
+        }
+        
+        .username:hover {
+            background: var(--telegram-blue);
+            color: white;
+            border-color: var(--telegram-blue);
+        }
+        
+        /* ИНСТРУКЦИЯ */
+        .instructions {
+            background: var(--gray-light);
+            border-radius: var(--radius-sm);
+            padding: 25px;
+            margin-top: 30px;
+            text-align: left;
+        }
+        
+        .instructions h3 {
+            color: var(--telegram-blue);
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .instructions ol {
+            padding-left: 20px;
+        }
+        
+        .instructions li {
+            margin-bottom: 12px;
+            color: var(--gray);
+        }
+        
+        .instructions li strong {
+            color: var(--black);
+        }
+        
+        /* ПОДВАЛ */
+        .footer {
+            text-align: center;
+            color: rgba(255, 255, 255, 0.9);
+            margin-top: 40px;
+            font-size: 1rem;
+            padding: 20px;
+        }
+        
+        .footer a {
+            color: white;
+            text-decoration: underline;
+        }
+        
+        /* АДАПТИВНОСТЬ */
+        @media (max-width: 768px) {
+            .card {
+                padding: 40px 25px;
+            }
+            
+            .title {
+                font-size: 2.2rem;
+            }
+            
+            .telegram-logo {
+                width: 80px;
+                height: 80px;
+                font-size: 40px;
+            }
+            
+            .main-button {
+                padding: 20px 35px;
+                font-size: 1.2rem;
+            }
+            
+            .username {
+                font-size: 1.7rem;
+                padding: 12px 25px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .title {
+                font-size: 1.9rem;
+            }
+            
+            .subtitle {
+                font-size: 1.1rem;
+            }
+            
+            .main-button {
+                flex-direction: column;
+                gap: 10px;
+                padding: 18px;
+            }
+            
+            body {
+                padding: 15px;
+            }
+        }
+        
+        /* УТИЛИТЫ */
+        .copy-hint {
+            font-size: 0.9rem;
+            color: var(--gray);
+            margin-top: 10px;
+            font-style: italic;
+        }
+        
+        .telegram-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(0, 136, 204, 0.1);
+            color: var(--telegram-blue);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- БЕЙДЖ TELEGRAM -->
+        <div class="telegram-badge">
+            <i class="fab fa-telegram"></i>
+            Официальная страница связи
+        </div>
+        
+        <!-- ОСНОВНАЯ КАРТОЧКА -->
+        <div class="card">
+            <!-- ЛОГОТИП -->
+            <div class="telegram-logo">
+                <i class="fab fa-telegram"></i>
+            </div>
+            
+            <!-- ЗАГОЛОВОК -->
+            <h1 class="title">Связь с Владиславом Апет</h1>
+            <p class="subtitle">Быстрая и удобная связь через Telegram</p>
+            
+            <!-- ОСНОВНАЯ КНОПКА -->
+            <a href="https://t.me/vladislavapet" class="main-button" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-telegram"></i>
+                Написать в Telegram
+                <i class="fas fa-arrow-right"></i>
+            </a>
+            
+            <!-- USERNAME -->
+            <div class="username-box">
+                <div class="username-label">Или скопируйте username:</div>
+                <div class="username" onclick="copyUsername()" title="Нажмите чтобы скопировать">
+                    @vladislavapet
+                </div>
+                <div class="copy-hint">Нажмите на username для копирования</div>
+            </div>
+            
+            <!-- ИНСТРУКЦИЯ -->
+            <div class="instructions">
+                <h3><i class="fas fa-info-circle"></i> Как связаться:</h3>
+                <ol>
+                    <li><strong>Нажмите кнопку "Написать в Telegram" выше</strong></li>
+                    <li>Или <strong>скопируйте username @vladislavapet</strong></li>
+                    <li>Откройте приложение Telegram на устройстве</li>
+                    <li>Вставьте username в поиск и напишите сообщение</li>
+                </ol>
+            </div>
+        </div>
+        
+        <!-- ПОДВАЛ -->
+        <footer class="footer">
+            <p>Сайт для связи через Telegram • vladislav-connect.com • Работает 24/7</p>
+            <p style="margin-top: 10px; opacity: 0.8;">
+                <i class="fas fa-mobile-alt"></i> Адаптировано для всех устройств
+                <span style="margin: 0 10px">•</span>
+                <i class="fas fa-bolt"></i> Мгновенная связь
+            </p>
+        </footer>
+    </div>
+
+    <!-- СКРИПТЫ -->
+    <script>
+        // Копирование username
+        function copyUsername() {
+            const username = '@vladislavapet';
+            navigator.clipboard.writeText(username).then(() => {
+                // Анимация успешного копирования
+                const usernameElement = document.querySelector('.username');
+                const originalText = usernameElement.textContent;
+                const originalColor = usernameElement.style.color;
+                const originalBackground = usernameElement.style.background;
+                
+                usernameElement.textContent = '✓ Скопировано!';
+                usernameElement.style.color = 'white';
+                usernameElement.style.background = '#4CAF50';
+                usernameElement.style.borderColor = '#4CAF50';
+                
+                setTimeout(() => {
+                    usernameElement.textContent = originalText;
+                    usernameElement.style.color = originalColor;
+                    usernameElement.style.background = originalBackground;
+                    usernameElement.style.borderColor = '';
+                }, 1500);
+            }).catch(err => {
+                console.error('Ошибка копирования:', err);
+            });
+        }
+        
+        // Анимация при загрузке
+        document.addEventListener('DOMContentLoaded', function() {
+            // Плавное появление
+            const elements = document.querySelectorAll('.card, .telegram-badge, .footer');
+            elements.forEach((el, index) => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(20px)';
+                
+                setTimeout(() => {
+                    el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                    el.style.opacity = '1';
+                    el.style.transform = 'translateY(0)';
+                }, index * 100);
+            });
+            
+            // Отслеживание кликов
+            document.querySelector('.main-button').addEventListener('click', function() {
+                console.log('Пользователь перешел в Telegram');
+                // Можно добавить аналитику здесь
+            });
+            
+            // Показать анимацию через 2 секунды
+            setTimeout(() => {
+                const button = document.querySelector('.main-button');
+                button.style.animation = 'pulse 2s infinite';
+            }, 2000);
+        });
+        
+        // Определение устройства
+        const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+        if (isMobile) {
+            document.body.classList.add('mobile-device');
+        }
+    </script>
+</body>
+</html>
